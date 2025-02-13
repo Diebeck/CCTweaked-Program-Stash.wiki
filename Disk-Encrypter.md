@@ -2,7 +2,9 @@ Encrypts the computer's files with a custom password, keeping them safe.
 
 ### Installation
 
-`wget run https://raw.githubusercontent.com/Diebeck/CCTweaked-Program-Stash/refs/heads/main/Utility/diskEncrypter/diskEncrypterInstaller.lua`
+```
+wget run https://raw.githubusercontent.com/Diebeck/CCTweaked-Program-Stash/refs/heads/main/Utility/diskEncrypter/diskEncrypterInstaller.lua
+```
 
 ### Usage
 
