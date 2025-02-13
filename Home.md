@@ -2,17 +2,17 @@ Here you'll find short descriptions of each program and the command to install t
 
 * Utility
   * [[Mirror]]
-  * Simple GPS on Startup
-  * Chatty
-  * Term Utils
-  * Disk Encrypter
+  * [[Simple GPS on Startup]]
+  * [[Chatty]]
+  * [[Term Utils]]
+  * [[Disk Encrypter]]
 * Turtle
-  * BSTOR
-  * INVMAN
+  * [[BSTOR]]
+  * [[INVMAN]]
 * Communication
-  * Transmitter / Receiver
-  * AI Installer
+  * [[Transmitter / Receiver]]
+  * [[AI Installer]]
 * Fun
-  * Palette
+  * [[Palette]]
 * Destructive
-  * Reformat
+  * [[Reformat]]
