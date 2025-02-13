@@ -2,7 +2,9 @@ Mirrors a computer's screen onto an attached monitor. _Originally created by Woj
 
 ### Installation
 
-`wget https://raw.githubusercontent.com/Diebeck/CCTweaked-Program-Stash/refs/heads/main/Utility/mirror.lua`
+```
+wget https://raw.githubusercontent.com/Diebeck/CCTweaked-Program-Stash/refs/heads/main/Utility/mirror.lua
+```
 
 ### Usage
 
