@@ -6,7 +6,7 @@ Lets the user speak in chat through the computer. Needs a chat box peripheral. _
 
 ### Usage
 
-`chatty <name> <brackets>`
+`chatty [name] [brackets]`
 
 Giving no arguments will default it to "[AI]" with green text.
 
