@@ -1,6 +1,4 @@
-_Requires Adv. Peripherals._
-
-Lets the user speak in chat through the computer. Needs a chat box peripheral.
+Lets the user speak in chat through the computer. Needs a chat box peripheral. _Requires Adv. Peripherals._
 
 ### Installation
 
