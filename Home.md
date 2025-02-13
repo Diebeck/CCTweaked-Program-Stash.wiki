@@ -1,6 +1,6 @@
 Here you'll find short descriptions of each program and how to install them.
 
-* Utility
+* ### Utility
   * [[Mirror]]
   * [[Simple GPS on Startup]]
   * [[Chatty]]
