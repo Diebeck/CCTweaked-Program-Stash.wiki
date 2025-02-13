@@ -2,7 +2,9 @@ Lets the user speak in chat through the computer. Needs a chat box peripheral. _
 
 ### Installation
 
-`wget https://raw.githubusercontent.com/Diebeck/CCTweaked-Program-Stash/refs/heads/main/Utility/chatty.lua`
+```
+wget https://raw.githubusercontent.com/Diebeck/CCTweaked-Program-Stash/refs/heads/main/Utility/chatty.lua
+```
 
 ### Usage
 
