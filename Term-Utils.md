@@ -12,6 +12,8 @@ Graphically displays files inside directories with a tree graph
 
 If no arguments are provided, it will display the current folder with maximum depth.
 
+![image](https://github.com/user-attachments/assets/c916c42a-d5f1-4d30-acb3-70b86a8098d0)
+
 ## Find
 
 Finds any files with a specific name and outputs their paths.
@@ -20,7 +22,5 @@ Finds any files with a specific name and outputs their paths.
 
 Special characters like "*" will search for any string.
 
-***
-![image](https://github.com/user-attachments/assets/c916c42a-d5f1-4d30-acb3-70b86a8098d0)
 ![image](https://github.com/user-attachments/assets/b56c997b-6c0d-4946-8b5f-d6500da2cdee)
 
