@@ -2,11 +2,11 @@ _Requires Adv. Peripherals._
 
 Lets the user speak in chat through the computer. Needs a chat box peripheral.
 
-Installation
+### Installation
 
 `wget https://raw.githubusercontent.com/Diebeck/CCTweaked-Program-Stash/refs/heads/main/Utility/chatty.lua`
 
-Usage
+### Usage
 
 `chatty <name> <brackets>`
 
