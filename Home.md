@@ -1,7 +1,7 @@
 Here you'll find short descriptions of each program and the command to install them.
 
 * Utility
-  * Mirror
+  * [[Mirror]]
   * Simple GPS on Startup
   * Chatty
   * Term Utils
