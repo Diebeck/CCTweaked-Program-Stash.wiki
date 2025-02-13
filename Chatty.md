@@ -8,7 +8,9 @@ Installation
 
 Usage
 
-``
+`chatty <name> <brackets>`
+
+Giving no arguments will default it to "[AI]" with green text.
 
 ![image](https://github.com/user-attachments/assets/89a6af65-2c34-478f-996d-4bf9deca17f5)
 ![image](https://github.com/user-attachments/assets/908c5282-02de-4242-9e59-305543ca1b89)
