@@ -2,7 +2,9 @@ Adds useful programs for the terminal interface.
 
 ### Installation
 
-`wget run https://raw.githubusercontent.com/Diebeck/CCTweaked-Program-Stash/refs/heads/main/Utility/termUtils/termUtilsInstaller.lua`
+```
+wget run https://raw.githubusercontent.com/Diebeck/CCTweaked-Program-Stash/refs/heads/main/Utility/termUtils/termUtilsInstaller.lua
+```
 
 ## Tree
 
