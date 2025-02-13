@@ -1,4 +1,4 @@
-Here you'll find short descriptions of each program and the command to install them.
+Here you'll find short descriptions of each program and how to install them.
 
 * Utility
   * [[Mirror]]
