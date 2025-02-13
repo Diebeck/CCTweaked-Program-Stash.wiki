@@ -6,4 +6,4 @@ Runs a GPS server on startup. Useful if the GPS computers are ever shutdown due 
 
 ###Setup
 
-Edit the new startup.lua file and change the "CHANGEME" values to the computer's X, Y, Z positions.
+Edit the new startup.lua file and change the "CHANGEME" values to the computer's X, Y, Z coordinates.
